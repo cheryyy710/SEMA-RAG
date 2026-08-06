@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+!runs/.gitkeep
+corpus/
+data/
+!corpus/
+corpus/*
+!corpus/README.md

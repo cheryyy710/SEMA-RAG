@@ -1,0 +1,7 @@
+python-dotenv>=1.0.0
+ollama>=0.3.0
+langchain-core>=0.3.0
+numpy>=1.26.0
+faiss-cpu>=1.8.0
+torch>=2.2.0
+transformers>=4.40.0
